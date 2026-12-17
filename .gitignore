@@ -1,0 +1,24 @@
+# Dati ISTAT e derivati: NON devono mai essere pubblicati
+data/*
+!data/README_data.md
+
+# Output: i file .rds dei modelli contengono la rete completa con gli attributi (microdati)
+output/*
+!output/.gitkeep
+
+# Dati sintetici generati localmente
+synthetic/data/
+
+# File di sessione R
+.Rhistory
+.RData
+.RDataTmp
+.Rproj.user/
+*.rds
+python/__pycache__/
+__pycache__/
+synthetic/raw/
+
+# Qualsiasi foglio Excel (es. output degli script Python lanciati nella cartella del repository)
+*.xlsx
+!docs/codebook_variabili_ISTAT_2021.xlsx
